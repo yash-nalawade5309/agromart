@@ -23,3 +23,16 @@ Customers get fresh products at a lower cost.
     - feature/cart
     - feature/order
     - feature/dashboard
+
+ ## User stroies
+US-1: As a farmer, I want to register so that I can sell my products on AgroMart.
+
+US-2: As a farmer, I want to add my products with price so that customers can buy them.
+
+US-3: As a customer, I want to search vegetables and fruits so that I can buy fresh products.
+
+US-4: As a customer, I want to add products to cart so that I can order them.
+
+US-5: As a customer, I want to place an order so that I can get products at home.
+
+US-6: As a farmer, I want to see customer orders so that I can deliver them.
